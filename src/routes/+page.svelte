@@ -4,6 +4,6 @@
 
 <Skeleton count={3} />
 
-{#each { length: 4 } as _}
-  <div>placeholder</div>
+{#each { length: 4 }, i}
+  <div>placeholder {i}</div>
 {/each}

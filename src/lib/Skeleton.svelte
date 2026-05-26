@@ -2,6 +2,6 @@
   let { count = 4 }: { count?: number } = $props();
 </script>
 
-{#each { length: count } as _, i}
+{#each { length: count }, i}
   <div class="skeleton-item">Loading {i}...</div>
 {/each}
